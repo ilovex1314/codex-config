@@ -1,0 +1,12 @@
+.DS_Store
+*.bak
+*.backup
+*.tmp
+auth.json
+sessions/
+cache/
+logs_*.sqlite*
+state_*.sqlite*
+goals_*.sqlite*
+*.sqlite-shm
+*.sqlite-wal

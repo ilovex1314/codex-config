@@ -1,0 +1,13 @@
+version = 1
+id = "ai"
+kind = "cron"
+name = "工作日 AI 晨间简报"
+prompt = "请生成一份工作日晨间 AI 技术学习简报。联网搜索并汇总过去 24 小时到最近几天内，主要 AI 厂商、开源社区、开发者社区中比较火爆的 AI 应用场景、落地方案、工具链或产品实践。筛选最重要的 3-5 条即可，优先选择对 AI 技术学习有启发的内容。输出请用中文，按“学习视角”组织：每条包含标题、为什么重要、涉及的关键技术/架构/方法、可以如何学习或复现、来源链接。最后给出一个简短的今日学习路线建议。避免泛泛新闻罗列，重点提炼可迁移的方法和方案。"
+status = "ACTIVE"
+rrule = "FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR;BYHOUR=9;BYMINUTE=0;BYSECOND=0"
+model = "gpt-5.4"
+reasoning_effort = "medium"
+execution_environment = "local"
+cwds = ["G:\\work"]
+created_at = 1780572771686
+updated_at = 1780572771686

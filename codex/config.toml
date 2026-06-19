@@ -1,0 +1,124 @@
+service_tier = "default"
+
+
+notify = [ "C:\\Users\\Administrator\\AppData\\Local\\OpenAI\\Codex\\runtimes\\cua_node\\789504f803e82e2b\\bin\\node_modules\\@oai\\sky\\bin\\windows\\codex-computer-use.exe", "turn-ended" ]
+
+[marketplaces.openai-bundled]
+last_updated = "2026-06-15T13:50:14Z"
+source_type = "local"
+source = '\\?\C:\Users\Administrator\.codex\.tmp\bundled-marketplaces\openai-bundled'
+
+[features]
+js_repl = false
+
+[desktop]
+conversationDetailMode = "STEPS_COMMANDS"
+ambient-suggestions-enabled = false
+appearanceTheme = "dark"
+keepRemoteControlAwakeWhilePluggedIn = true
+
+[desktop.appearanceLightChromeTheme]
+accent = "#22C55E"
+contrast = 43
+ink = "#2f3437"
+opaqueWindows = true
+surface = "#fbf7ef"
+
+[desktop.appearanceLightChromeTheme.fonts]
+
+[desktop.appearanceLightChromeTheme.semanticColors]
+diffAdded = "#16833a"
+diffRemoved = "#a83a32"
+skill = "#22C55E"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#22C55E"
+contrast = 50
+ink = "#d8d3e6"
+opaqueWindows = true
+surface = "#302a3d"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#98c379"
+diffRemoved = "#e06c75"
+skill = "#22C55E"
+
+[windows]
+sandbox = "elevated"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\skill-skill']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\git-clone-failed-failed-to-locate']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\git-reset-failed-fatal-unable-to']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\chrome-plugin-chrome-openai-bundled-file']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\4']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-04\codex-vscode-vscode-codex-vscode']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-03\token']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-04\vscode-vscode']
+trust_level = "trusted"
+
+[projects.'g:\work']
+trust_level = "trusted"
+
+[projects.'c:\users\administrator\documents\codex\2026-06-04\study-rag-skill-test']
+trust_level = "trusted"
+
+[plugins."github@openai-curated"]
+enabled = true
+
+[plugins."slack@openai-curated"]
+enabled = true
+
+[plugins."chrome@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."superpowers@openai-curated"]
+enabled = true
+
+[plugins."hyperframes@openai-curated"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[tui.model_availability_nux]
+"gpt-5.5" = 1
+
+[mcp_servers.node_repl]
+args = []
+command = 'C:\Users\Administrator\AppData\Local\OpenAI\Codex\runtimes\cua_node\789504f803e82e2b\bin\node_repl.exe'
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = 'C:\Users\Administrator\AppData\Local\OpenAI\Codex\runtimes\cua_node\789504f803e82e2b\bin\node_modules'
+NODE_REPL_NODE_PATH = 'C:\Users\Administrator\AppData\Local\OpenAI\Codex\runtimes\cua_node\789504f803e82e2b\bin\node.exe'
+NODE_REPL_TRUSTED_CODE_PATHS = 'C:\Users\Administrator\.codex'
+CODEX_HOME = 'C:\Users\Administrator\.codex'
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "27dca86fd6b571c49414a4b78e46b57bcf683a46cd1319799c11fbb6cfae3110,bdc61752e0f9d9b1e73e3cba25ca71d3d9fe54d335ed8196378106081474d7c1"
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = "Control the in-app browser in conjunction with the Browser Plugin."
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative."
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.609.41114"
+SKY_CUA_NATIVE_PIPE = "1"
+SKY_CUA_NATIVE_PIPE_DIRECTORY = '\\.\pipe\codex-computer-use-165d5ee8-dd09-4ec3-a211-b15696016887'
+CODEX_CLI_PATH = 'C:\Users\Administrator\AppData\Local\OpenAI\Codex\bin\f1c7ee7a13db5fed\codex.exe'

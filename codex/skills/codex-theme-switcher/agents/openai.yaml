@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 主题切换器"
+  short_description: "切换 Codex 桌面端护眼主题"
+  default_prompt: "使用 $codex-theme-switcher 把 Codex 切换到 dimmed 柔和暗色主题。"
